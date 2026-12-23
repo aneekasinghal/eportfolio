@@ -100,12 +100,12 @@ footer{padding:26px 0 46px;text-align:center;color:var(--muted);font-size:14px}
 #lb.on{display:grid}#lb img{max-width:100%;max-height:100%;border-radius:12px;background:#fff}
 @media(max-width:860px){.hero .w,.about,.ex{grid-template-columns:1fr}.hero .w{gap:20px;padding-top:36px}.conn{display:none}header .w{flex-wrap:wrap}nav{width:100%}.persp{min-height:330px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero *{animation:none!important}.card,.cc,.btn{transition:none}}
-.about{grid-template-columns:220px 1fr}
+.about{grid-template-columns:200px 1fr}
 .vid{margin:0}
-.vid video{display:block;width:100%;max-width:220px;border:2px solid var(--ink);border-radius:22px;box-shadow:8px 8px 0 var(--ac);background:#000}
-.vid small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
+.vid video{display:block;width:100%;border:2px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--ac);background:#000}
+.vid small{display:block;margin-top:12px;color:var(--muted);font-size:13px}
 .now{grid-column:1/-1}
-@media(max-width:860px){.about{grid-template-columns:1fr}.vid video{max-width:200px;margin:0 auto}.vid small{text-align:center}}
+@media(max-width:860px){.about{grid-template-columns:1fr}.vid{max-width:200px;margin:0 auto}.vid small{text-align:center}}
 </style>
 </head>
 <body>
@@ -129,15 +129,14 @@ footer{padding:26px 0 46px;text-align:center;color:var(--muted);font-size:14px}
 <section id="about"><div class="w">
  <div class="head"><h2>About</h2><i></i></div>
  <div class="about">
+  <div class="vid" id="intro">
+   <video controls playsinline preload="metadata">
+    <source src="intro.mp4" type="video/mp4">
+   </video>
+   <small>AI-generated avatar introduction</small>
+  </div>
   <div>
    <p class="lead">I am a Computer Science Engineering student specializing in Generative AI at Manav Rachna University, curious about how machines can create new things and driven to build practical systems that help people.</p>
-   <div class="vid" id="intro">
- <video controls playsinline preload="metadata">
-  <source src="intro.mp4" type="video/mp4">
-  Your browser does not support the video tag.
- </video>
- <small> Introduction using AI avatar </small>
-</div>
    <p>I chose Generative AI because I love coding and I'm curious about how machines can create new things like text and images. It's a fast-growing field, and I want to build a career as a Generative AI engineer.</p>
    <p>My hands-on learning so far includes a Flask and MySQL Student Record Management System, an AQI prediction project where our group compared four regression models, and an AI Scholarship Navigator prototype that matches students to scholarships using TF-IDF and cosine similarity, backed by an invention disclosure filed at Manav Rachna.</p>
    <p>Beyond the classroom, I completed a 15-day social internship teaching underprivileged children, and I volunteer at events, from registration desks to quiz certificates. I like learning by building and by helping.</p>
