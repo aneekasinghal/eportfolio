@@ -100,6 +100,9 @@ footer{padding:26px 0 46px;text-align:center;color:var(--muted);font-size:14px}
 #lb.on{display:grid}#lb img{max-width:100%;max-height:100%;border-radius:12px;background:#fff}
 @media(max-width:860px){.hero .w,.about,.ex{grid-template-columns:1fr}.hero .w{gap:20px;padding-top:36px}.conn{display:none}header .w{flex-wrap:wrap}nav{width:100%}.persp{min-height:330px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero *{animation:none!important}.card,.cc,.btn{transition:none}}
+.vid{margin:0 0 26px}
+.vid video{display:block;width:100%;max-width:460px;border:2px solid var(--ink);border-radius:22px;box-shadow:8px 8px 0 var(--ac);background:#000}
+.vid small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
@@ -114,7 +117,7 @@ footer{padding:26px 0 46px;text-align:center;color:var(--muted);font-size:14px}
   <h1>Aneeka Singhal</h1>
   <div class="tag">Generative AI engineer in the making</div>
   <p class="sub">B.Tech CSE (Generative AI) student at Manav Rachna University. I build with Python, machine learning and the web.</p>
-  <div class="btns"><a class="btn p" href="#projects">View projects</a><span class="btn off">CV coming soon</span></div>
+  <div class="btns"><a class="btn p" href="#projects">View projects</a> <a class="btn" href="#intro">Watch intro</a> <span class="btn off">CV coming soon</span></div>
   <div class="facts"><div><b>8.22</b><span>Current CGPA</span></div><div><b>2029</b><span>Graduating</span></div><div><b>3</b><span>Projects built</span></div></div>
  </div>
  <div class="persp" id="ps"><div class="tilt" id="tt" role="img" aria-label="Portrait of Aneeka Singhal"><span class="fl" style="left:-56px;top:28px;transform:translateZ(60px)">{ }</span><span class="fl" style="right:-50px;top:120px;transform:translateZ(80px);animation-delay:-1.4s">AI</span><span class="fl" style="left:-44px;bottom:30px;transform:translateZ(50px);animation-delay:-2.2s">&lt;/&gt;</span></div></div>
@@ -125,6 +128,13 @@ footer{padding:26px 0 46px;text-align:center;color:var(--muted);font-size:14px}
  <div class="about">
   <div>
    <p class="lead">I am a Computer Science Engineering student specializing in Generative AI at Manav Rachna University, curious about how machines can create new things and driven to build practical systems that help people.</p>
+   <div class="vid" id="intro">
+ <video controls playsinline preload="metadata">
+  <source src="intro.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+ </video>
+ <small> Introduction using AI avatar </small>
+</div>
    <p>I chose Generative AI because I love coding and I'm curious about how machines can create new things like text and images. It's a fast-growing field, and I want to build a career as a Generative AI engineer.</p>
    <p>My hands-on learning so far includes a Flask and MySQL Student Record Management System, an AQI prediction project where our group compared four regression models, and an AI Scholarship Navigator prototype that matches students to scholarships using TF-IDF and cosine similarity, backed by an invention disclosure filed at Manav Rachna.</p>
    <p>Beyond the classroom, I completed a 15-day social internship teaching underprivileged children, and I volunteer at events, from registration desks to quiz certificates. I like learning by building and by helping.</p>
