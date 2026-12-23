@@ -100,9 +100,12 @@ footer{padding:26px 0 46px;text-align:center;color:var(--muted);font-size:14px}
 #lb.on{display:grid}#lb img{max-width:100%;max-height:100%;border-radius:12px;background:#fff}
 @media(max-width:860px){.hero .w,.about,.ex{grid-template-columns:1fr}.hero .w{gap:20px;padding-top:36px}.conn{display:none}header .w{flex-wrap:wrap}nav{width:100%}.persp{min-height:330px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero *{animation:none!important}.card,.cc,.btn{transition:none}}
-.vid{margin:0 0 26px}
-.vid video{display:block;width:100%;max-width:460px;border:2px solid var(--ink);border-radius:22px;box-shadow:8px 8px 0 var(--ac);background:#000}
+.about{grid-template-columns:220px 1fr}
+.vid{margin:0}
+.vid video{display:block;width:100%;max-width:220px;border:2px solid var(--ink);border-radius:22px;box-shadow:8px 8px 0 var(--ac);background:#000}
 .vid small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
+.now{grid-column:1/-1}
+@media(max-width:860px){.about{grid-template-columns:1fr}.vid video{max-width:200px;margin:0 auto}.vid small{text-align:center}}
 </style>
 </head>
 <body>
